@@ -1,0 +1,638 @@
+# DO NOT EDIT !!!
+# Created by 'etc/bin/api_version_to_yaml.py etc/api etc/api/api-list.yaml etc/api/api-list.yaml'
+# DO NOT EDIT !!!
+api:
+  list:
+    abusiveexperiencereport:
+    - v1
+    acceleratedmobilepageurl:
+    - v1
+    accessapproval:
+    - v1
+    - v1beta1
+    accesscontextmanager:
+    - v1
+    - v1beta
+    adexchangebuyer:
+    - v1.3
+    - v1.4
+    adexchangebuyer2:
+    - v2beta1
+    adexchangeseller:
+    - v2.0
+    adexperiencereport:
+    - v1
+    admin:
+    - directory_v1
+    - reports_v1
+    admob:
+    - v1
+    adsense:
+    - v1.4
+    - v2
+    adsensehost:
+    - v4.1
+    alertcenter:
+    - v1beta1
+    analytics:
+    - v3
+    analyticsadmin:
+    - v1alpha
+    analyticsdata:
+    - v1beta
+    analyticsreporting:
+    - v4
+    androiddeviceprovisioning:
+    - v1
+    androidenterprise:
+    - v1
+    androidmanagement:
+    - v1
+    androidpublisher:
+    - v2
+    - v3
+    apigateway:
+    - v1
+    apigee:
+    - v1
+    apikeys:
+    - v2
+    appengine:
+    - v1
+    - v1beta4
+    - v1beta5
+    appsactivity:
+    - v1
+    appstate:
+    - v1
+    area120tables:
+    - v1alpha1
+    artifactregistry:
+    - v1
+    - v1beta1
+    assuredworkloads:
+    - v1
+    authorizedbuyersmarketplace:
+    - v1
+    autoscaler:
+    - v1beta2
+    baremetalsolution:
+    - v2
+    bigquery:
+    - v2
+    bigqueryconnection:
+    - v1beta1
+    bigquerydatatransfer:
+    - v1
+    bigqueryreservation:
+    - v1
+    bigtableadmin:
+    - v2
+    billingbudgets:
+    - v1
+    - v1beta1
+    binaryauthorization:
+    - v1
+    - v1beta1
+    blogger:
+    - v3
+    books:
+    - v1
+    calendar:
+    - v3
+    certificatemanager:
+    - v1
+    chat:
+    - v1
+    chromemanagement:
+    - v1
+    chromepolicy:
+    - v1
+    chromeuxreport:
+    - v1
+    civicinfo:
+    - v2
+    classroom:
+    - v1
+    cloudasset:
+    - v1
+    - v1beta1
+    cloudbilling:
+    - v1
+    cloudbuild:
+    - v1
+    cloudchannel:
+    - v1
+    clouddebugger:
+    - v2
+    clouddeploy:
+    - v1
+    clouderrorreporting:
+    - v1beta1
+    cloudfunctions:
+    - v1
+    cloudidentity:
+    - v1
+    cloudiot:
+    - v1
+    cloudkms:
+    - v1
+    - v1beta1
+    cloudlatencytest:
+    - v2
+    cloudmonitoring:
+    - v2beta2
+    cloudprivatecatalog:
+    - v1beta1
+    cloudprivatecatalogproducer:
+    - v1beta1
+    cloudprofiler:
+    - v2
+    cloudresourcemanager:
+    - v1
+    - v1beta1
+    - v2
+    - v3
+    cloudscheduler:
+    - v1
+    - v1beta1
+    cloudsearch:
+    - v1
+    cloudshell:
+    - v1
+    cloudsupport:
+    - v2beta
+    cloudtasks:
+    - v2
+    - v2beta2
+    - v2beta3
+    cloudtrace:
+    - v1
+    - v2
+    clouduseraccounts:
+    - vm_beta
+    commentanalyzer:
+    - v1alpha1
+    composer:
+    - v1
+    compute:
+    - v1
+    connectors:
+    - v1
+    consumersurveys:
+    - v2
+    contactcenterinsights:
+    - v1
+    container:
+    - v1
+    containeranalysis:
+    - v1beta1
+    - v1
+    content:
+    - v2
+    - v2sandbox
+    coordinate:
+    - v1
+    customsearch:
+    - v1
+    datacatalog:
+    - v1beta1
+    - v1
+    dataflow:
+    - v1b4
+    - v1b3
+    datafusion:
+    - v1
+    - v1beta1
+    datalabeling:
+    - v1beta1
+    datamigration:
+    - v1
+    datapipelines:
+    - v1
+    dataplex:
+    - v1
+    dataproc:
+    - v1
+    datastore:
+    - v1
+    - v1beta3
+    datastream:
+    - v1
+    deploymentmanager:
+    - v2
+    - v2beta2
+    dfareporting:
+    - v2.8
+    - v3.0
+    - v3.2
+    - v3.3
+    - v3.4
+    - v3.5
+    dialogflow:
+    - v2
+    - v2beta1
+    - v3
+    digitalassetlinks:
+    - v1
+    discovery:
+    - v1
+    displayvideo:
+    - v1
+    dlp:
+    - v2
+    - v2beta1
+    dns:
+    - v1
+    - v2
+    docs:
+    - v1
+    documentai:
+    - v1
+    - v1beta2
+    domains:
+    - v1beta1
+    - v1
+    domainsrdap:
+    - v1
+    doubleclickbidmanager:
+    - v1
+    - v1.1
+    doubleclicksearch:
+    - v2
+    drive:
+    - v2
+    - v3
+    driveactivity:
+    - v2
+    essentialcontacts:
+    - v1
+    eventarc:
+    - v1
+    factchecktools:
+    - v1alpha1
+    fcm:
+    - v1
+    fcmdata:
+    - v1beta1
+    file:
+    - v1
+    - v1beta1
+    firebase:
+    - v1beta1
+    firebaseappcheck:
+    - v1beta
+    firebasedatabase:
+    - v1beta
+    firebasedynamiclinks:
+    - v1
+    firebasehosting:
+    - v1
+    - v1beta1
+    firebaseml:
+    - v1
+    firebaseremoteconfig:
+    - v1
+    firebaserules:
+    - v1
+    firebasestorage:
+    - v1beta
+    firestore:
+    - v1
+    - v1beta1
+    fitness:
+    - v1
+    fusiontables:
+    - v2
+    games:
+    - v1
+    gamesconfiguration:
+    - v1configuration
+    gameservices:
+    - v1
+    gamesmanagement:
+    - v1management
+    gan:
+    - v1beta1
+    genomics:
+    - v1
+    gkehub:
+    - v1
+    gmail:
+    - v1
+    gmailpostmastertools:
+    - v1
+    - v1beta1
+    groupsmigration:
+    - v1
+    groupssettings:
+    - v1
+    healthcare:
+    - v1
+    - v1beta1
+    homegraph:
+    - v1
+    iam:
+    - v1
+    iamcredentials:
+    - v1
+    iap:
+    - v1
+    - v1beta1
+    ideahub:
+    - v1beta
+    identitytoolkit:
+    - v3
+    ids:
+    - v1
+    indexing:
+    - v3
+    jobs:
+    - v3
+    - v4
+    keep:
+    - v1
+    kgsearch:
+    - v1
+    language:
+    - v1
+    - v1beta1
+    libraryagent:
+    - v1
+    licensing:
+    - v1
+    lifesciences:
+    - v2beta
+    localservices:
+    - v1
+    logging:
+    - v2
+    - v2beta1
+    managedidentities:
+    - v1
+    manager:
+    - v1beta2
+    manufacturers:
+    - v1
+    memcache:
+    - v1
+    - v1beta2
+    metastore:
+    - v1beta
+    mirror:
+    - v1
+    ml:
+    - v1
+    monitoring:
+    - v3
+    mybusiness:
+    - v4
+    mybusinessaccountmanagement:
+    - v1
+    mybusinessbusinesscalls:
+    - v1
+    mybusinessbusinessinformation:
+    - v1
+    mybusinesslodging:
+    - v1
+    mybusinessnotifications:
+    - v1
+    mybusinessplaceactions:
+    - v1
+    mybusinessqanda:
+    - v1
+    mybusinessverifications:
+    - v1
+    networkconnectivity:
+    - v1alpha1
+    - v1
+    networkmanagement:
+    - v1
+    networksecurity:
+    - v1
+    networkservices:
+    - v1
+    notebooks:
+    - v1
+    oauth2:
+    - v2
+    ondemandscanning:
+    - v1
+    orgpolicy:
+    - v2
+    osconfig:
+    - v1
+    - v1alpha2
+    - v1beta
+    oslogin:
+    - v1
+    - v1beta
+    pagespeedonline:
+    - v2
+    - v4
+    - v5
+    partners:
+    - v2
+    paymentsresellersubscription:
+    - v1
+    people:
+    - v1
+    photoslibrary:
+    - v1
+    playablelocations:
+    - v3
+    playcustomapp:
+    - v1
+    playintegrity:
+    - v1
+    playmoviespartner:
+    - v1
+    plus:
+    - v1
+    plusdomains:
+    - v1
+    policyanalyzer:
+    - v1
+    policysimulator:
+    - v1
+    policytroubleshooter:
+    - v1
+    poly:
+    - v1
+    prediction:
+    - v1.6
+    privateca:
+    - v1beta1
+    - v1
+    prod_tt_sasportal:
+    - v1alpha1
+    proximitybeacon:
+    - v1beta1
+    pubsub:
+    - v1
+    - v1beta2
+    pubsublite:
+    - v1
+    qpxexpress:
+    - v1
+    realtimebidding:
+    - v1
+    recaptchaenterprise:
+    - v1
+    recommendationengine:
+    - v1beta1
+    recommender:
+    - v1
+    - v1beta1
+    redis:
+    - v1
+    remotebuildexecution:
+    - v2
+    replicapool:
+    - v1beta2
+    replicapoolupdater:
+    - v1beta1
+    reseller:
+    - v1sandbox
+    resourcesettings:
+    - v1
+    resourceviews:
+    - v1beta2
+    retail:
+    - v2
+    run:
+    - v1
+    - v2
+    runtimeconfig:
+    - v1
+    - v1beta1
+    safebrowsing:
+    - v4
+    sasportal:
+    - v1alpha1
+    script:
+    - v1
+    searchconsole:
+    - v1
+    secretmanager:
+    - v1
+    - v1beta1
+    securitycenter:
+    - v1
+    servicebroker:
+    - v1
+    serviceconsumermanagement:
+    - v1
+    servicecontrol:
+    - v1
+    - v2
+    servicedirectory:
+    - v1
+    - v1beta1
+    servicemanagement:
+    - v1
+    servicenetworking:
+    - v1
+    - v1beta
+    serviceregistry:
+    - alpha
+    serviceusage:
+    - v1
+    serviceuser:
+    - v1
+    sheets:
+    - v4
+    siteverification:
+    - v1
+    slides:
+    - v1
+    smartdevicemanagement:
+    - v1
+    sourcerepo:
+    - v1
+    spanner:
+    - v1
+    spectrum:
+    - v1explorer
+    speech:
+    - v1
+    - v1beta1
+    sql:
+    - v1beta4
+    sqladmin:
+    - v1beta4
+    - v1
+    storage:
+    - v1
+    storagetransfer:
+    - v1
+    streetviewpublish:
+    - v1
+    sts:
+    - v1
+    surveys:
+    - v2
+    tagmanager:
+    - v1
+    - v2
+    taskqueue:
+    - v1beta2
+    tasks:
+    - v1
+    testing:
+    - v1
+    texttospeech:
+    - v1
+    toolresults:
+    - v1
+    - v1beta3
+    tpu:
+    - v1
+    - v1alpha1
+    trafficdirector:
+    - v2
+    transcoder:
+    - v1beta1
+    - v1
+    translate:
+    - v2
+    - v3
+    urlshortener:
+    - v1
+    vault:
+    - v1
+    vectortile:
+    - v1
+    verifiedaccess:
+    - v1
+    versionhistory:
+    - v1
+    videointelligence:
+    - v1
+    - v1beta1
+    vision:
+    - v1
+    vmmigration:
+    - v1
+    walletobjects:
+    - v1
+    webfonts:
+    - v1
+    webmasters:
+    - v3
+    webrisk:
+    - v1
+    websecurityscanner:
+    - v1
+    - v1beta
+    workflowexecutions:
+    - v1
+    workflows:
+    - v1
+    youtube:
+    - v3
+    youtubeanalytics:
+    - v1
+    - v2
+    youtubereporting:
+    - v1
